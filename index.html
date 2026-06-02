@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agrinho 2026 - Agro Forte, Futuro Sustentável</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header id="header">
+    <div class="container">
+      <h1 class="logo">🌾 Agrinho 2026</h1>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">☰</button>
+      <nav id="nav">
+        <a href="#inicio">Início</a>
+        <a href="#sobre">O Programa</a>
+        <a href="#pilares">Pilares</a>
+        <a href="#saiba-mais">Saiba Mais</a>
+        <a href="#quiz">Quiz</a>
+        <a href="#galeria">Galeria</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="container">
+        <h2 id="tituloHero">Agro Forte, Futuro Sustentável</h2>
+        <p>A força do campo preservando o meio ambiente para as próximas gerações</p>
+        <a href="#sobre" class="btn">Conheça o Tema 2026</a>
+      </div>
+    </section>
+
+    <section id="sobre" class="sobre">
+      <div class="container">
+        <h3>O que é o Agrinho?</h3>
+        <p>O Agrinho é o maior programa de responsabilidade social do Sistema FAEP/SENAR-PR. Desde 1995, conecta educação e agronegócio nas escolas públicas do Paraná com temas de cidadania, saúde, trabalho e meio ambiente.</p>
+        <p>Mais de 2,5 milhões de alunos já participaram. O programa transforma a sala de aula em espaço de discussão sobre o papel do campo na sociedade.</p>
+        <p><strong>Tema 2026:</strong> Como o agronegócio brasileiro lidera a produção de alimentos cuidando do meio ambiente através de tecnologia e inovação.</p>
+        <p class="disclaimer"><strong>Aviso:</strong> Este é um site independente de estudo. Site oficial: <a href="https://www.sistemafaep.org.br/agrinho" target="_blank" rel="noopener">sistemafaep.org.br/agrinho</a></p>
+      </div>
+    </section>
+
+    <section id="pilares" class="pilares">
+      <div class="container">
+        <h3>Os 3 Pilares do Tema</h3>
+        <div class="cards">
+          <div class="card" data-anima="esquerda">
+            <div class="icon">🚜</div>
+            <h4>Agro Forte</h4>
+            <p>Tecnologia no campo, drones, agricultura de precisão, biotecnologia. O agro que bate recordes com eficiência e alimenta 1 bilhão de pessoas no mundo.</p>
+          </div>
+          <div class="card" data-anima="centro">
+            <div class="icon">🌳</div>
+            <h4>Meio Ambiente</h4>
+            <p>Preservação de nascentes, Código Florestal, ILPF, energia solar no campo. O Brasil preserva 66% da vegetação nativa. O produtor rural é guardião da natureza.</p>
+          </div>
+          <div class="card" data-anima="direita">
+            <div class="icon">🌎</div>
+            <h4>Futuro Sustentável</h4>
+            <p>Segurança alimentar, carbono neutro, economia circular. Práticas que garantem alimento hoje sem faltar amanhã para as próximas gerações.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="saiba-mais" class="saiba-mais">
+      <div class="container">
+        <h3>Por que Agro e Meio Ambiente andam juntos?</h3>
+        <div class="texto-colunas">
+          <div class="coluna">
+            <h4>1. Tecnologia que preserva</h4>
+            <p>Agricultura de precisão usa GPS e sensores para aplicar água e fertilizante só onde precisa. Isso economiza até 30% de recursos naturais. Drones mapeiam a lavoura e identificam pragas sem precisar desmatar.</p>
+
+            <h4>2. Produtor que conserva</h4>
+            <p>O Código Florestal obriga propriedades rurais a manterem até 80% de reserva legal na Amazônia. No Brasil, 20% de toda vegetação preservada está dentro de fazendas. O campo protege mais que muitos parques.</p>
+          </div>
+          <div class="coluna">
+            <h4>3. ILPF: Integração Lavoura-Pecuária-Floresta</h4>
+            <p>Sistema que planta grãos, cria gado e mantém árvores na mesma área. Aumenta a produção, recupera solo degradado e captura carbono. Já são 17 milhões de hectares assim no Brasil.</p>
+
+            <h4>4. Energia limpa no campo</h4>
+            <p>Fazendas com placas solares e biogás de dejetos animais geram a própria energia. O agro brasileiro é o que menos emite gases de efeito estufa por tonelada de alimento produzido no mundo.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="quiz" class="quiz">
+      <div class="container">
+        <h3>Quiz: Você sabe tudo sobre Agro Sustentável?</h3>
+        <div id="quiz-container">
+          <div id="pergunta-container">
+            <p id="numero-pergunta">Pergunta 1 de 5</p>
+            <h4 id="pergunta-texto"></h4>
+            <div id="opcoes"></div>
+          </div>
+          <div id="resultado-container" class="escondido">
+            <h4 id="resultado-titulo"></h4>
+            <p id="resultado-texto"></p>
+            <p id="pontuacao-final"></p>
+            <button id="btn-reiniciar" class="btn">Tentar Novamente</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="galeria" class="galeria">
+      <div class="container">
+        <h3>Galeria: Campo e Tecnologia</h3>
+        <div class="grid-galeria">
+          <img src="https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=500" alt="Plantação sustentável com sistema de irrigação" loading="lazy">
+          <img src="https://images.unsplash.com/photo-1560493676-04071c5f467b?w=500" alt="Drone sobrevoando lavoura para monitoramento" loading="lazy">
+          <img src="https://images.unsplash.com/photo-1592982537447-7440770cbfb9?w=500" alt="Colheita mecanizada no campo" loading="lazy">
+          <img src="https://images.unsplash.com/photo-1499529112087-3cb3b73cec95?w=500" alt="Trator em área de preservação ambiental" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" class="contato">
+      <div class="container">
+        <h3>Inscrições Agrinho 2026</h3>
+        <div class="contador">
+          <p>Faltam <span id="dias">--</span> dias para encerrar as inscrições</p>
+        </div>
+        <a href="https://www.sistemafaep.org.br/agrinho" target="_blank" rel="noopener" class="btn">Acessar Site Oficial</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>Site independente sobre o Programa Agrinho | 2026</p>
+      <button id="btnTopo" class="btn-topo" aria-label="Voltar ao topo">↑ Topo</button>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/5541999999999?text=Quero%20saber%20mais%20sobre%20o%20Agrinho" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">💬</a>
+
+  <script src="script.js"></script>
+</body>
+</html>
